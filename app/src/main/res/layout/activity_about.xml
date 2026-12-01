@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F6F9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About WattWise"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#087F78"
+            android:padding="10dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp"
+            android:background="#FFFFFF">
+
+            <ImageView
+                android:id="@+id/imgStudent"
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:src="@drawable/haziq"
+                android:scaleType="centerCrop"
+                android:contentDescription="Student photograph"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Student Information"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#087F78"
+                android:layout_marginTop="18dp"/>
+
+            <TextView
+                android:id="@+id/tvStudentName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Full Name: MUHAMMAD HAZIQ AMIR BIN KHALIDI"
+                android:textColor="#34495E"
+                android:textSize="15sp"
+                android:paddingTop="12dp"/>
+
+            <TextView
+                android:id="@+id/tvStudentId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Student ID: 2024275162"
+                android:textColor="#34495E"
+                android:textSize="15sp"
+                android:paddingTop="8dp"/>
+
+            <TextView
+                android:id="@+id/tvCourse"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Course: CDCS2405C"
+                android:textColor="#34495E"
+                android:textSize="15sp"
+                android:paddingTop="8dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Application Website"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#087F78"
+                android:layout_marginTop="22dp"/>
+
+            <TextView
+                android:id="@+id/tvWebsite"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Visit WattWise GitHub"
+                android:textColor="#1769AA"
+                android:textSize="15sp"
+                android:clickable="true"
+                android:focusable="true"
+                android:paddingTop="8dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:layout_marginTop="16dp"
+            android:background="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How to Use WattWise"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#087F78"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Select the electricity bill month from the Month dropdown list.\n\n2. Enter your electricity consumption in kWh. The accepted range is 1 to 1000 units.\n\n3. Enter the rebate percentage between 0% and 5%.\n\n4. Press Calculate Bill to calculate your electricity charges.\n\n5. View the Total Charges and Final Cost After Rebate displayed on the main screen.\n\n6. Press View Records to see previously saved electricity bills.\n\n7. Select a record to view its details, update the information or delete the record."
+                android:textSize="14sp"
+                android:textColor="#34495E"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="14dp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WattWise Electricity Bill Calculator\n© 2026 All Rights Reserved."
+            android:textColor="#718096"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:padding="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
